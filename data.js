@@ -185,3 +185,75 @@ const CONVERSATION_2_SIMILAR = [
     lines:[
       { speaker:"Reza", text:"Excuse me Mr. Karimi, I wonder if you could help me." },
       { speaker:"Mr. Karimi", text:"Sure. How can I help you?" },
+      { speaker:"Reza", text:"I'd like some information about a good English dictionary." },
+      { speaker:"Mr. Karimi", text:"Well, have you ever used a dictionary?" },
+      { speaker:"Reza", text:"Actually, I haven't. But I've heard that a good dictionary can help me learn English better." },
+      { speaker:"Mr. Karimi", text:"That's right. First, I recommend a learner's dictionary." },
+      { speaker:"Reza", text:"What is a learner's dictionary?" },
+      { speaker:"Mr. Karimi", text:"It is designed for foreign students. It also helps them learn English better." },
+      { speaker:"Reza", text:"What type do you suggest?" },
+      { speaker:"Mr. Karimi", text:"I suppose a monolingual dictionary is more suitable for you." },
+      { speaker:"Reza", text:"And what about levels?" },
+      { speaker:"Mr. Karimi", text:"There are usually three levels: elementary, intermediate and advanced. For you, an elementary one is OK." },
+      { speaker:"Reza", text:"Do I need a small size one?" },
+      { speaker:"Mr. Karimi", text:"Yes, a pocket dictionary. You can carry it wherever you go." },
+      { speaker:"Reza", text:"Thanks, that's a good idea!" }
+    ]
+  },
+  {
+    title:"درباره فرهنگ لغت آنلاین",
+    lines:[
+      { speaker:"Sara", text:"Excuse me Mr. Rahimi, I wonder if you could help me." },
+      { speaker:"Mr. Rahimi", text:"Sure. How can I help you?" },
+      { speaker:"Sara", text:"I'd like some information about a good dictionary for my smart phone." },
+      { speaker:"Mr. Rahimi", text:"Have you ever used an online dictionary?" },
+      { speaker:"Sara", text:"Actually, I haven't. But I've heard that free online dictionaries are very useful." },
+      { speaker:"Mr. Rahimi", text:"That's right. There are some free dictionaries for PCs and apps for smart phones." },
+      { speaker:"Sara", text:"What type do you suggest?" },
+      { speaker:"Mr. Rahimi", text:"I suppose a monolingual dictionary is more suitable for you, because you can find word information in English." },
+      { speaker:"Sara", text:"And what about levels?" },
+      { speaker:"Mr. Rahimi", text:"There are three levels: elementary, intermediate and advanced. An elementary one is OK for you." },
+      { speaker:"Sara", text:"Is it expensive?" },
+      { speaker:"Mr. Rahimi", text:"No, such dictionaries are not expensive. By the way, you can use a free online dictionary, too." },
+      { speaker:"Sara", text:"Thanks, that's a good idea!" }
+    ]
+  },
+  {
+    title:"درباره فرهنگ لغت جیبی",
+    lines:[
+      { speaker:"Nima", text:"Excuse me Mr. Ahmadi, I wonder if you could help me." },
+      { speaker:"Mr. Ahmadi", text:"Sure. How can I help you?" },
+      { speaker:"Nima", text:"I'd like some information about a pocket dictionary." },
+      { speaker:"Mr. Ahmadi", text:"Oh, well. Have you ever used a pocket dictionary?" },
+      { speaker:"Nima", text:"Actually, I haven't. But I've heard that a pocket dictionary is very useful." },
+      { speaker:"Mr. Ahmadi", text:"That's right. A pocket dictionary is small in size. You can carry it wherever you go." },
+      { speaker:"Nima", text:"What type do you suggest?" },
+      { speaker:"Mr. Ahmadi", text:"I suppose a monolingual dictionary is more suitable for you." },
+      { speaker:"Nima", text:"And what about levels?" },
+      { speaker:"Mr. Ahmadi", text:"There are usually three levels: elementary, intermediate and advanced. An elementary one is OK for you as a high school student." },
+      { speaker:"Nima", text:"Is it expensive?" },
+      { speaker:"Mr. Ahmadi", text:"No, such dictionaries are not expensive. By the way, there are some free dictionaries for PCs and apps for smart phones." },
+      { speaker:"Nima", text:"Thanks, that's a good idea, but I'd like to use a pocket dictionary!" }
+    ]
+  }
+];
+
+// ==================== ساختار دروس ====================
+const LESSONS = {
+  lesson1: {
+    title:"درس ۱",
+    subtitle:"Dr. Mohammad Gharib",
+    conversationText: CONVERSATION_1_TEXT,
+    sentences: CONVERSATION_1_SENTENCES,
+    flashcards: CONVERSATION_1_FLASHCARDS,
+    similar: CONVERSATION_1_SIMILAR
+  },
+  lesson2: {
+    title:"درس ۲",
+    subtitle:"Look it Up!",
+    conversationText: CONVERSATION_2_TEXT,
+    sentences: CONVERSATION_2_SENTENCES,
+    flashcards: CONVERSATION_2_FLASHCARDS,
+    similar: CONVERSATION_2_SIMILAR
+  }
+};
